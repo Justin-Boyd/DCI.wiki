@@ -57,6 +57,7 @@ Use this lesson companion to help you retain and synthesize the information that
 
 1. What does SIEM stand for and why is it essential in cybersecurity?
 2. Fill in the chart to show the key features that differentiate SIM, SEM, and SIEM:
+
 | Feature | Security Information Management (SIM) | Security Event Management (SEM) | Security Information and Event Management (SIEM) |
 | :---         | :---         | :---         | :---         |
 | Automatic Log Collection |   |   |   |
@@ -69,6 +70,7 @@ Use this lesson companion to help you retain and synthesize the information that
 | Real-time Security Alerts Analysis |   |   |   |
 | Software Appliances or Managed Services |   |   |   |
 | Data Aggregation from Many Sources |   |   |   |
+
 3. Which of the three, SIM, SEM, or SIEM, offers real-time security alert analysis?
 4. What is the primary function of the correlation engine in a SIEM system?
 5. What are some of the key components and features of SIEM systems as described in the text?
