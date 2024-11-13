@@ -44,49 +44,49 @@ Use this lesson companion to help you retain and synthesize the information that
 ## ClamAV Introduction
 
 1. What is ClamAV and what kind of antivirus software is it?
-1. How does ClamAV cater to diverse user preferences in terms of interface options?
-1. What is the main advantage of ClamAV's flexibility?
-1. Name three benefits of using ClamAV for antivirus protection.
-1. What is one drawback associated with ClamAV's scan processing speed?
-1. Why is it mentioned that ClamAV cannot guarantee 100% protection against viruses and threats?
-1. Which configuration file in ClamAV allows users to customize scanning behavior and parameters?
-1. What does the freshclam.conf file control and why is it important for antivirus software?
+2. How does ClamAV cater to diverse user preferences in terms of interface options?
+3. What is the main advantage of ClamAV's flexibility?
+4. Name three benefits of using ClamAV for antivirus protection.
+5. What is one drawback associated with ClamAV's scan processing speed?
+6. Why is it mentioned that ClamAV cannot guarantee 100% protection against viruses and threats?
+7. Which configuration file in ClamAV allows users to customize scanning behavior and parameters?
+8. What does the freshclam.conf file control and why is it important for antivirus software?
 
 ## Antivirus Problems and Risks
 
 1. What is a false positive in antivirus software and what can it lead to?
-1. In the context of antivirus software, what is a false negative and why is it considered risky?
-1. Why is it essential to understand and manage false positives and false negatives in antivirus software?
-1. What are three factors that contribute to false positive occurrences in antivirus software?
-1. Why is it critical to address zero-day vulnerabilities swiftly?
-1. What is the "exploited pre-patch" situation concerning zero-day vulnerabilities?
-1. What are some techniques employed by attackers to evade detection by antivirus programs?
-1. How does the use of fileless attacks pose a challenge for antivirus programs?
-1. Why is understanding evasion techniques important for developing effective cybersecurity defenses?
+2. In the context of antivirus software, what is a false negative and why is it considered risky?
+3. Why is it essential to understand and manage false positives and false negatives in antivirus software?
+4. What are three factors that contribute to false positive occurrences in antivirus software?
+5. Why is it critical to address zero-day vulnerabilities swiftly?
+6. What is the "exploited pre-patch" situation concerning zero-day vulnerabilities?
+7. What are some techniques employed by attackers to evade detection by antivirus programs?
+8. How does the use of fileless attacks pose a challenge for antivirus programs?
+9. Why is understanding evasion techniques important for developing effective cybersecurity defenses?
 
 ## Endpoint Detection and Response
 
 1. What does EDR stand for and how does it help organizations with security threats?
-1. What is the primary function of an internal firewall in endpoint security?
-1. Explain the roles of HIDS and HIPS in endpoint security.
-1. What purpose does a sandbox serve in endpoint security and how does it aid in threat identification and mitigation?
-1. How does device control and BYOD security expand the security perimeter and what risks can it pose?
-1. Why is it essential to establish and enforce device control policies in BYOD security?
-1. What is the key difference between EDR and AV regarding their focus on security?
-1. In terms of visibility and response, what does EDR require to identify malicious behavior and how does this differ from traditional AV?
-1. On which aspect does EDR primarily concentrate its protection efforts and what are the key objectives of AV?
+2. What is the primary function of an internal firewall in endpoint security?
+3. Explain the roles of HIDS and HIPS in endpoint security.
+4. What purpose does a sandbox serve in endpoint security and how does it aid in threat identification and mitigation?
+5. How does device control and BYOD security expand the security perimeter and what risks can it pose?
+6. Why is it essential to establish and enforce device control policies in BYOD security?
+7. What is the key difference between EDR and AV regarding their focus on security?
+8. In terms of visibility and response, what does EDR require to identify malicious behavior and how does this differ from traditional AV?
+9. On which aspect does EDR primarily concentrate its protection efforts and what are the key objectives of AV?
 
 ## YARA Rules and Signatures
 
 1. How do antivirus signatures help with the identification and detection of malware?
-1. How can changing signature database formats among antivirus vendors impact detection effectiveness?
-1. What are body-based signatures and how do they work in antivirus signatures?
-1. Describe what the --md5 flag is used for in Sigtool.
-1. What is the significance of the full file path when creating or inspecting signatures with Sigtool?
-1. What purpose does the test.hdb file serve when generated with Sigtool?
-1. How do logical signatures differ from regular antivirus signatures and what role do file extensions like *.ldb play in logical signatures?
-1. Why is the EICAR file essential for testing antivirus software and which precaution should be taken when creating an allowlist database?
-1. What is the function of YARA rules in antivirus programs and how do they help detect malware?
-1. List the key components of the structure of YARA rules.
-1. In ClamAV, how are YARA rule signatures supported and what is the significance of file extensions like '.yar' or '.yara'?
-1. What is PhishSigs in ClamAV and what types of file extensions are associated with this specialized database?
+2. How can changing signature database formats among antivirus vendors impact detection effectiveness?
+3. What are body-based signatures and how do they work in antivirus signatures?
+4. Describe what the --md5 flag is used for in Sigtool.
+5. What is the significance of the full file path when creating or inspecting signatures with Sigtool?
+6. What purpose does the test.hdb file serve when generated with Sigtool?
+7. How do logical signatures differ from regular antivirus signatures and what role do file extensions like *.ldb play in logical signatures?
+8. Why is the EICAR file essential for testing antivirus software and which precaution should be taken when creating an allowlist database?
+9. What is the function of YARA rules in antivirus programs and how do they help detect malware?
+10. List the key components of the structure of YARA rules.
+11. In ClamAV, how are YARA rule signatures supported and what is the significance of file extensions like '.yar' or '.yara'?
+12. What is PhishSigs in ClamAV and what types of file extensions are associated with this specialized database?
