@@ -30,41 +30,33 @@
 
 a
 
-A. 
+A. Data loss prevention (DLP)
 
-B. 
+B. Antivirus / Antimalware
 
-C. 
+C. Encryption
 
-D. 
+D. Allow listing
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
 a
 
-A. 
+A. Enhance the system's performance.
 
-B. 
+B. Provide new user interfaces.
 
-C. 
+C. Update the operating system of the user's device.
 
-D. 
-
-<details><summary>Answer</summary>
-  <pre>
-  l
-  </pre>
-</details>
-
-a
+D. Maintain effectiveness in detecting and combating threats, and find the newest known viruses and malware.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  D
   </pre>
 </details>
 
@@ -108,33 +100,33 @@ a
 
 a
 
-A. 
+A. High processing speed.
 
-B. 
+B. Frequent software updates.
 
-C. 
+C. Open-source and cross-platform nature.
 
-D. 
+D. Built-in host firewall.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
 a
 
-A. 
+A. Customizing scan behavior.
 
-B. 
+B. Adjusting virus database update intervals.
 
-C. 
+C. Managing scheduled tasks.
 
-D. 
+D. Enforcing security policies.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
@@ -142,7 +134,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  False - 
   </pre>
 </details>
 
@@ -176,33 +168,33 @@ a
 
 a
 
-A. 
+A. When a legitimate file is incorrectly identified as malicious.
 
-B. 
+B. When a real virus is detected.
 
-C. 
+C. When the software fails to update its virus database.
 
-D. 
+D. When the antivirus software doesn't respond.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  A
   </pre>
 </details>
 
 a
 
-A. 
+A. A software weakness that has been fixed by the vendor.
 
-B. 
+B. A recently discovered software weakness.
 
-C. 
+C. A vulnerability that only affects older software.
 
-D. 
+D. A vulnerability in antivirus software.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
@@ -210,7 +202,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
@@ -245,33 +237,33 @@ a
 
 a
 
-A. 
+A. Removing malware.
 
-B. 
+B. Identifying and responding to malicious activity on the host.
 
-C. 
+C. Blocking network traffic.
 
-D. 
+D. Enhancing device control policies.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
 a
 
-A. 
+A. Identifying malicious activities on the host.
 
-B. 
+B. Blocking unauthorized network connections.
 
-C. 
+C. Running suspicious programs and files.
 
-D. 
+D. Monitoring removable storage devices.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
@@ -279,7 +271,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
@@ -335,33 +327,33 @@ a
 
 a
 
-A. 
+A. Identifying and removing malware.
 
-B. 
+B. Describing specific patterns to identify files based on predefined conditions.
 
-C. 
+C. generating cryptographic hash checksums.
 
-D. 
+D. Providing URL listings for potential phishing sites.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  B
   </pre>
 </details>
 
 a
 
-A. 
+A. 32 strings per rule.
 
-B. 
+B. 48 strings per rule.
 
-C. 
+C. 64 strings per rule.
 
-D. 
+D. Unlimited strings per rule.
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  C
   </pre>
 </details>
 
@@ -369,7 +361,7 @@ a
 
 <details><summary>Answer</summary>
   <pre>
-  l
+  True
   </pre>
 </details>
 
